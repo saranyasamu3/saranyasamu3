@@ -40,5 +40,5 @@ to build scalable full-stack applications.
 
 ## 📫 Connect With Me
 
-- LinkedIn: YOUR_LINKEDIN_URL
-- GitHub: https://github.com/Saranya003
+- LinkedIn: https://www.linkedin.com/in/saranya-s-339461160/
+- GitHub: https://github.com/saranyasamu3
